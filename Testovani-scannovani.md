@@ -1,1 +1,1 @@
-TODO
+Aplikace se sklada ze dvou zakladnich casti vysilani a nacitani okolnich zarizeni.
